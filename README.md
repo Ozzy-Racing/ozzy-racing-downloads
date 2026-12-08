@@ -12,7 +12,7 @@ Official downloads for the **Ozzy Racing** app, a free toolbox for Gran Turismo 
 | Mac (Apple Silicon and Intel) | the `universal.dmg` file |
 | Linux (64-bit) | the `.AppImage` file, or the `.deb` file for Ubuntu, Debian and Mint |
 
-The iPhone and Android apps come from the App Store and Google Play. Everything, with install help, is on the download page: https://www.ozzyracing.co.uk/download
+The iPhone and Android apps come from the App Store and Google Play.
 
 This repository holds the installers only. There's no source code here.
 
